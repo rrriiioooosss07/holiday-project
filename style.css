@@ -1,0 +1,184 @@
+/*  
+
+    IG: @iioozz_10
+    TikTok: @ciel_ios
+    
+*/
+
+body {
+    background: linear-gradient(
+        -45deg,
+        #162447,
+        #1f4068,
+        #e43f5a,
+        #f7b733
+    );
+    background-size: 400% 400%;
+    animation: backgroundMove 12s ease infinite;
+
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 50px 20px;
+    min-height: 100vh;
+    box-sizing: border-box;
+}
+
+
+.card {
+    background: rgba(210, 238, 255, 0.92);
+    max-width: 550px;
+    margin: 60px auto;
+    padding: 45px 35px;
+    text-align: center;
+    border-radius: 20px;
+    border: 1px solid rgba(255, 255, 255, 0.7);
+    box-shadow: 0 10px 35px rgba(0, 30, 80, 0.25);
+    animation: cardAppear 1s ease-out;
+    backdrop-filter: blur(8px);
+}
+
+
+h1 {
+    color: #16466b;
+    font-size: 32px;
+    margin-bottom: 25px;
+}
+
+p {
+    color: #34566f;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+h3 {
+    color: #247ba0;
+    margin-top: 30px;
+}
+
+.card p:last-child {
+    color: #16466b;
+    font-weight: bold;
+    margin-top: 25px;
+}
+
+
+@keyframes backgroundMove {
+    0% {
+        background-position: 0% 50%;
+    }
+
+    50% {
+        background-position: 100% 50%;
+    }
+
+    100% {
+        background-position: 0% 50%;
+    }
+}
+
+@keyframes cardAppear {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+.tree {
+    font-size: 65px;
+    margin-bottom: 15px;
+    animation: treeBounce 3s ease-in-out infinite;
+}
+
+body::before {
+    content: "❄     ❄          ❄       ❄";
+    position: fixed;
+    top: -30px;
+    left: 0;
+    width: 100%;
+    color: white;
+    font-size: 22px;
+    letter-spacing: 35px;
+    opacity: 0.8;
+    pointer-events: none;
+    animation: snowfall 8s linear infinite;
+    z-index: 2;
+}
+
+
+@keyframes snowfall {
+    from {
+        transform: translateY(-20px);
+    }
+
+    to {
+        transform: translateY(110vh);
+    }
+}
+
+
+@keyframes treeBounce {
+    0%, 100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-8px);
+    }
+}
+
+
+@media (prefers-reduced-motion: reduce) {
+    body, .tree, body::before {
+        animation: none;
+    }
+}
+
+
+.snow {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+    overflow: hidden;
+    z-index: 10;
+}
+
+.snow span {
+    position: absolute;
+    top: -20px;
+    color: white;
+    opacity: 0.75;
+    animation: snowFall linear infinite;
+}
+
+/* Spread snow across the whole screen */
+.snow span:nth-child(1) { left: 3%; font-size: 12px; animation-duration: 8s; }
+.snow span:nth-child(2) { left: 13%; font-size: 16px; animation-duration: 11s; }
+.snow span:nth-child(3) { left: 23%; font-size: 10px; animation-duration: 9s; }
+.snow span:nth-child(4) { left: 33%; font-size: 14px; animation-duration: 12s; }
+.snow span:nth-child(5) { left: 43%; font-size: 12px; animation-duration: 10s; }
+.snow span:nth-child(6) { left: 53%; font-size: 16px; animation-duration: 9s; }
+.snow span:nth-child(7) { left: 63%; font-size: 11px; animation-duration: 13s; }
+.snow span:nth-child(8) { left: 73%; font-size: 15px; animation-duration: 10s; }
+.snow span:nth-child(9) { left: 83%; font-size: 12px; animation-duration: 11s; }
+.snow span:nth-child(10) { left: 93%; font-size: 14px; animation-duration: 8s; }
+
+@keyframes snowFall {
+    0% {
+        transform: translateY(-30px) translateX(0);
+    }
+    100% {
+        transform: translateY(110vh) translateX(20px);
+    }
+}
+
+/*  IG: @iioozz_10
+    TikTok: @ciel_ios
+    */
